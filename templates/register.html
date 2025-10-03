@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="login-container">
+    <div class="login-box">
+        <h2>Register</h2>
+
+        <!-- Flash messages -->
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                <div class="flash-messages">
+                    {% for category, message in messages %}
+                        <div class="flash {{ category }}">{{ message }}</div>
+                    {% endfor %}
+                </div>
+            {% endif %}
+        {% endwith %}
+
+        <!-- Registration form -->
+        <form method="POST">
+            {{ form.hidden_tag() }}
+
+            <div class="input-group">
+                {{ form.username.label }}
+                {{ form.username(class="") }}
+            </div>
+
+            <div class="input-group">
+                {{ form.password.label }}
+                {{ form.password(class="") }}
+            </div>
+
+            <button type="submit" class="btn">{{ form.submit.label.text }}</button>
+        </form>
+
+        <p class="register-link">
+            Already have an account? <a href="{{ url_for('login') }}">Login</a>
+        </p>
+    </div>
+</div>
+{% endblock %}

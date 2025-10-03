@@ -1,0 +1,149 @@
+body { font-family: Arial; background:#f4f4f8; margin:0; padding:0; }
+.container { width: 400px; margin: 50px auto; padding:20px; background:white; border-radius:8px; box-shadow:0 0 10px rgba(0,0,0,0.1);}
+h2 { text-align:center; }
+input, button { padding:8px; margin:5px 0;}
+button { background:#007bff; color:white; border:none; border-radius:5px; cursor:pointer; }
+button:hover { background:#0056b3; }
+ul { list-style:none; padding:0;}
+li { padding:5px 0;}
+.flashes li { padding:5px; margin:5px 0; border-radius:4px; }
+.flashes .success { background:#d4edda; color:#155724; }
+.flashes .danger { background:#f8d7da; color:#721c24; }
+.flashes .info { background:#cce5ff; color:#004085; }
+.flashes .warning { background:#fff3cd; color:#856404; }
+
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #fff5e6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 400px;
+}
+
+.login-box {
+    background-color: #fff;
+    padding: 40px 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    text-align: center;
+    width: 350px;
+}
+
+.login-box h2 {
+    margin-bottom: 30px;
+    color: #333;
+}
+
+.input-group {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #00b300;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #009900;
+}
+
+.flash-messages {
+    margin-bottom: 15px;
+}
+
+.flash {
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 8px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.flash.success { background-color: #d4edda; color: #155724; }
+.flash.danger { background-color: #f8d7da; color: #721c24; }
+.flash.warning { background-color: #fff3cd; color: #856404; }
+
+.register-link {
+    margin-top: 20px;
+    font-size: 14px;
+}
+.register-link a {
+    color: #00b300;
+    text-decoration: none;
+}
+.register-link a:hover {
+    text-decoration: underline;
+}
+
+
+/* Small buttons for task actions */
+.btn-small {
+    padding: 5px 10px;
+    font-size: 13px;
+    border-radius: 4px;
+    text-decoration: none;
+    color: white;
+    background-color: #00b300;
+    margin-left: 5px;
+    transition: background 0.3s ease;
+}
+
+.btn-small:hover {
+    background-color: #009900;
+}
+
+.btn-danger {
+    background-color: #ff4d4f;
+}
+
+.btn-danger:hover {
+    background-color: #cc0000;
+}
+
+/* Task list styling */
+ul li {
+    list-style: none;
+}
+
+/* Logout link green */
+.register-link a {
+    color: #00b300;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.register-link a:hover {
+    text-decoration: underline;
+    color: #009900;
+}
